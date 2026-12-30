@@ -32,10 +32,10 @@ files in the Downloads folder into categories.
 3. Run the following command:
 
 ```bash
-python organiser.py
+py organiser.py
 ```
 
-On Windows, you can also use `py organiser.py`. On macOS/Linux, use `python3 organiser.py`.
+On Windows, you can use `py organiser.py`. On macOS/Linux, use `python3 organiser.py`.
 
 ### Using the Organizer
 
