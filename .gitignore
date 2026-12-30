@@ -1,0 +1,13 @@
+# Personal organizer history
+organizer_history.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor settings
+.vscode/
